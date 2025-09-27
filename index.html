@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azizography</title>
+    <link rel="stylesheet" href="universal.css">
+    <link rel="stylesheet" href="landingPage.css">
+    <link rel="stylesheet" href="aboutMe.css">
+    <link rel="stylesheet" href="myCaptures.css">
+    <link rel="stylesheet" href="myServices.css">
+    <link rel="stylesheet" href="clientReviews.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="contactMe.css">
+</head>
+<body>
+
+    <a href="https://wa.me/923112494768" class="whatsapp-float" target="_blank">
+ <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="whatsapp-icon">
+                      </a>
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">Azizography
+            <img src="Assets/camera-with-white-lens-svgrepo-com.svg" alt="">
+        </div>
+        
+        <!-- Hamburger Menu Button -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <div class="right">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About Me</a></li>
+                <li><a href="">My Captures</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="">Client Reviews</a></li>
+            </ul>
+        </div>
+
+        <a href="#contact" class="contact-btn">Contact Me</a>
+        <!-- toggle btn -->
+         <button class="mode-btn"  onclick="lightMode()"
+         >Light Mode</button>
+    </nav>
+    
+    <!-- Landing Page  -->
+    <section class="landing-page">
+        <div class="left-section">
+            Hi, My Name Is Faiq Aziz
+            <div>and I am a Passionate </div>
+            <span id="element"></span>
+        </div>
+        <div class="right-section">
+            <img src="Assets/Lp_f_-removebg-preview.png" alt="">
+        </div>
+    </section>
+    <hr>
+
+    <!-- About Me Section  -->
+    <section class="about-section">
+        <div class="about-heading">About &nbsp;Me</div>
+        <div class="about-items">
+            <div class="about-left">
+                <p id="text"></p>
+            </div>
+            <div class="pic-right">
+                <img src="Assets/about f.jpg" alt="">
+            </div>
+        </div>
+    </section>
+    <hr>
+    
+    <!-- My Captures Section  -->
+    <section class="my-clicks">
+        <header>
+            <h1 class="portfolio-title">My Captures</h1>
+            <p class="portfolio-desc">Capturing timeless moments with creativity, passion, and a unique perspective behind the lens.</p>
+        </header>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">ALL</button>
+            <button class="filter-btn" data-filter="street">STREET</button>
+            <button class="filter-btn" data-filter="wedding">WEDDING</button>
+            <button class="filter-btn" data-filter="concert">CONCERT</button>
+            <button class="filter-btn" data-filter="travel">TRAVEL</button>
+        </div>
+        
+        <div class="gallery">
+            <div class="gallery-item" data-category="travel">
+                <img src="Assets/travel pic 2.png" alt="Person in boat on lake">
+            </div>
+            <div class="gallery-item" data-category="street">
+                <img src="Assets/Street2.png" alt="European street with old buildings">
+            </div>
+            <div class="gallery-item" data-category="wedding">
+                <img src="Assets/Wedding Pic 1.jpeg" alt="Bicycle on cobblestone street">
+            </div>
+            <div class="gallery-item" data-category="travel">
+                <img src="Assets/travel pic 3.png" alt="View from airplane window">
+            </div>
+            <div class="gallery-item" data-category="street">
+                <img src="Assets/STREET1.png" alt="Colorful street with buildings">
+            </div>
+            <div class="gallery-item" data-category="wedding">
+                <img src="Assets/Wedding Image 2.jpeg" alt="Person in boat on lake">
+            </div>
+            <div class="gallery-item" data-category="concert">
+                <img src="Assets/Concert pic 1.png" alt="European street with old buildings">
+            </div>
+            <div class="gallery-item" data-category="wedding">
+                <img src="Assets/Wedding Pic 3.jpeg" alt="Bicycle on cobblestone street">
+            </div>
+            <div class="gallery-item" data-category="concert">
+                <img src="Assets/concert puc 2.png" alt="View from airplane window">
+            </div>
+        </div>
+    </section>
+    <hr>
+    <!-- My Services Section  -->
+
+ <section class="services-section">
+        <h2 class="services-title">My Services</h2>
+        <div class="services-container">
+            <div class="services-info">
+                <p class="services-description">I'd like to give you a unique photography experience, capture your products with excellent composition.</p>
+            
+            <div class="service-item">
+                <div class="service-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="6" width="20" height="12" rx="2" ry="2"></rect>
+                        <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                </div>
+                <div class="service-content">
+                    <h3 class="service-title">Photography</h3>
+                    <p class="service-description">Professional photography services with creative vision and technical expertise to showcase your products, events, or portraits in the best light.</p>
+                </div>
+            </div>
+            
+            <div class="service-item">
+                <div class="service-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 20h9"></path>
+                        <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                    </svg>
+                </div>
+                <div class="service-content">
+                    <h3 class="service-title">Retouch</h3>
+                    <p class="service-description">Advanced editing and retouching to enhance your images while maintaining a natural look, ensuring your photos stand out from the competition.</p>
+                </div>
+            </div>
+            
+            <div class="service-item">
+                <div class="service-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                        <line x1="7" y1="2" x2="7" y2="22"></line>
+                        <line x1="17" y1="2" x2="17" y2="22"></line>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <line x1="2" y1="7" x2="7" y2="7"></line>
+                        <line x1="2" y1="17" x2="7" y2="17"></line>
+                        <line x1="17" y1="17" x2="22" y2="17"></line>
+                        <line x1="17" y1="7" x2="22" y2="7"></line>
+                    </svg>
+                </div>
+                <div class="service-content">
+                    <h3 class="service-title">Filming</h3>
+                    <p class="service-description">Cinematic video production for commercials, events, or social media content that tells your story with professional quality and artistic direction.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="services-images">
+            <img src="Assets/serviceimg.png" alt="Nature macro photography" class="image-feature image-small">
+            <!-- <img src="Assets/servicesimg2.png" alt="Photographer in action" class="image-feature image-large"> -->
+            <div class="dot-indicator"></div>
+        </div>
+    </section>
+    <hr>
+
+    <!-- Client Reviews  -->
+
+
+    <section class="faiq-reviews-container">
+        <header class="faiq-reviews-header">
+            <h1 class="faiq-reviews-title">Client Reviews</h1>
+            <p class="faiq-reviews-subtitle">See what my clients have to say about my photography services</p>
+        </header>
+
+        <div class="faiq-reviews-grid">
+            <!-- Review 1 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Ayesha Khan</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"Faiq Aziz captured our engagement beautifully! His timing, creativity, and friendly nature made the whole process stress-free. Highly recommend!"</p>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Hamza Rehman</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"Absolutely loved the photoshoot. Faiq bhai's editing skills are next level and he knows how to make people feel comfortable in front of the camera."</p>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Mahnoor Fatima</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"Professional, punctual, and very talented. Our family event was made memorable thanks to Faiq Aziz's amazing photography."</p>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Ali Raza</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"The wedding video he created for us brought tears to our eyes. Beautiful transitions and perfect moments captured. JazakAllah for the effort!"</p>
+            </div>
+
+            <!-- Review 5 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Zara Qureshi</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"Faiq is not only skilled but also a very polite and cooperative person. He delivered beyond our expectations."</p>
+            </div>
+
+            <!-- Review 6 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Usman Tariq</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"Booked him for a corporate event. Super professional and delivered high-quality results quickly. Will book again soon!"</p>
+            </div>
+
+            <!-- Review 7 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Sana Javed</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"Very creative with his angles and compositions. Also very understanding of what the client wants. Thank you Faiq bhai!"</p>
+            </div>
+
+            <!-- Review 8 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Ahmed Nawaz</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"He made my nikah ceremony look like a movie! Every detail was captured perfectly. The video was stunning!"</p>
+            </div>
+
+            <!-- Review 9 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Laiba Noor</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"Best photography experience ever! Faiq bhai knows how to bring out your natural expressions. Highly professional and kind."</p>
+            </div>
+
+            <!-- Review 10 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Bilal Shahid</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"Very organized, great communication, and top-notch photo and video quality. Everyone in my family loved the album."</p>
+            </div>
+
+            <!-- Review 11 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Mehwish Aslam</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"Faiq captured every emotion at our mehndi night so beautifully. His positive energy made the whole shoot so much fun!"</p>
+            </div>
+
+            <!-- Review 12 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Hassan Ali</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"From pre-wedding to the final reception, Faiq was always on point. Amazing photography and such a humble person to work with."</p>
+            </div>
+
+            <!-- Review 13 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Nimra Sohail</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"Faiq Aziz has an eye for detail. The candid moments he captured are my favorite! So natural and expressive."</p>
+            </div>
+
+            <!-- Review 14 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Imran Baig</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"Booked him for my daughter's birthday. The pictures looked straight out of a magazine. Very happy with the service."</p>
+            </div>
+
+            <!-- Review 15 -->
+            <div class="faiq-review-card">
+                <div class="faiq-review-header">
+                    <span class="faiq-reviewer-name">Areeba Khalid</span>
+                    <span class="faiq-review-stars">⭐️⭐️⭐️⭐️⭐️</span>
+                </div>
+                <p class="faiq-review-text">"I've worked with other photographers before, but Faiq's professionalism and calm attitude really stood out. Highly skilled and very dedicated."</p>
+            </div>
+        </div>
+    </section>
+    <br>
+    <br>
+    <hr>
+    <!-- Conatact Me  -->
+
+
+     <section class="contact-container">
+        <div class="headerrr">
+            <h1>Get In Touch</h1>
+            <p>I'd love to hear from you! Connect with me through any of these platforms.</p>
+        </div>
+        
+        <div class="contact-content">
+            <div class="contact-icons">
+                <div class="icon-box">
+                    <!-- <i class="fab fa-instagram"></i> -->
+                     <img src="Assets/icons8-instagram.svg" alt="">
+                </div>
+                <div class="icon-box">
+                    <!-- <i class="fab fa-facebook-f"></i> -->
+                     <img src="Assets/icons8-facebook.svg" alt="">
+                </div>
+                <div class="icon-box">
+                    <!-- <i class="fab fa-whatsapp"></i> -->
+                     <img src="Assets/icons8-whatsapp-logo-94.png" alt="" 
+                     height="60px">
+                </div>
+                <div class="icon-box">
+                    <!-- <i class="far fa-envelope"></i> -->
+                     <img src="Assets/icons8-gmail.svg" alt="">
+                </div>
+            </div>
+            
+            <div class="contact-details">
+                <div class="contact-item">
+                    <div class="contact-item-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="contact-item-content">
+                        <h3>Instagram</h3>
+                        <a href="https://www.instagram.com/faiq.aziz321/?igsh=MWlxbjNiZzh3MWYyaA%3D%3D" target="_blank">@faiq.aziz321</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-item-icon">
+                        <i class="fab fa-facebook-f"></i>
+                    </div>
+                    <div class="contact-item-content">
+                        <h3>Facebook</h3>
+                        <a href="https://www.facebook.com/faike.aziz?mibextid=wwXIfr&rdid=oHZxGqTI5smUvtjq&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F15Wq2gnAiU%2F%3Fmibextid%3DwwXIfr" target="_blank">Faiq Aziz</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-item-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="contact-item-content">
+                        <h3>WhatsApp</h3>
+                        <a href="https://wa.me/03112494768" target="_blank">03112494768</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-item-icon">
+                        <i class="far fa-envelope"></i>
+                    </div>
+                    <div class="contact-item-content">
+                        <h3>Email</h3>
+                        <a href="mailto:azizfaiq18@gmail.com">azizfaiq18@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+
+    </section>
+
+
+<!-- Footer Section -->
+    <footer class="faiq-footer">
+        <div class="faiq-footer-container">
+            <div class="faiq-copyright">
+                © 2025 Azizography. All Rights Reserved.
+            </div>
+            <div class="faiq-developer-credit">
+                Designed and Developed by 
+                <a href="https://www.linkedin.com/in/syed-moaaz-kamal-b0961333a/" class="faiq-developer-link" target="_blank" rel="noopener noreferrer">
+                    Syed Moaaz Kamal
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

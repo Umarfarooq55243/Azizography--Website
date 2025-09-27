@@ -1,0 +1,130 @@
+.faiq-reviews-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            overflow-x: hidden;
+        }
+
+        .faiq-reviews-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .faiq-reviews-title {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            transition: color 0.3s ease, transform 0.3s ease;
+            display: inline-block;
+            position: relative;
+        }
+
+        .faiq-reviews-title:hover {
+            color: rgb(62, 222, 124);
+            transform: scale(1.1);
+        }
+
+        .faiq-reviews-subtitle {
+            font-size: 1.2rem;
+            color: #aaa;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .faiq-reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .faiq-review-card {
+            background-color: rgb(62, 222, 124);
+            color: black;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 12px rgba(62, 222, 124, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .faiq-review-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 24px rgba(62, 222, 124, 0.3);
+        }
+
+        .faiq-review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .faiq-reviewer-name {
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-right: 0.5rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .faiq-review-stars {
+            color: #FFD700;
+            letter-spacing: 2px;
+            white-space: nowrap;
+        }
+
+        .faiq-review-text {
+            font-style: italic;
+            line-height: 1.6;
+            margin-top: auto;
+        }
+
+        /* Responsive breakpoints */
+        @media (max-width: 1200px) {
+            .faiq-reviews-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .faiq-reviews-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .faiq-reviews-grid {
+                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+                gap: 1.5rem;
+            }
+            
+            .faiq-reviews-title {
+                font-size: 2.5rem;
+            }
+
+            .faiq-reviews-subtitle {
+                font-size: 1.1rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .faiq-reviews-grid {
+                grid-template-columns: 1fr;
+                gap: 1.25rem;
+            }
+            
+            .faiq-reviews-title {
+                font-size: 2rem;
+            }
+
+            body {
+                padding: 1.5rem 0.75rem;
+            }
+
+            .faiq-review-card {
+                padding: 1.25rem;
+            }
+        }

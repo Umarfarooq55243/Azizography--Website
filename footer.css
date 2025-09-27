@@ -1,0 +1,58 @@
+ .faiq-footer {
+            margin-top: 4rem;
+            padding: 2rem 1rem;
+            background-color: rgba(10, 10, 10, 0.8);
+            border-top: 2px solid rgba(62, 222, 124, 0.4);
+        }
+
+        .faiq-footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .faiq-copyright {
+            color: #aaa;
+            margin-bottom: 0.75rem;
+            font-size: 1rem;
+        }
+
+        .faiq-developer-credit {
+            color: #888;
+            font-size: 0.95rem;
+        }
+
+        .faiq-developer-link {
+            color: rgb(62, 222, 124);
+            text-decoration: none;
+            position: relative;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .faiq-developer-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: rgb(62, 222, 124);
+            transition: width 0.3s ease;
+        }
+
+        .faiq-developer-link:hover {
+            color: rgb(142, 255, 182);
+            transform: scale(1.05);
+        }
+
+        .faiq-developer-link:hover:after {
+            width: 100%;
+        }
+
+        @media (max-width: 576px) {
+            .faiq-footer {
+                margin-top: 2.5rem;
+                padding: 1.5rem 0.75rem;
+            }
+        }

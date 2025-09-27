@@ -1,0 +1,461 @@
+@import url('https://fonts.googleapis.com/css2?family=Cal+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(0, 0, 5);
+    color: white;
+    font-family: "Roboto", sans-serif;
+    overflow-x: hidden;
+}
+
+/* Navigation Bar CSS */
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 20px;
+    position: relative;
+    z-index: 100;
+}
+
+.logo {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    color: rgb(62, 222, 124);
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 20px;
+    height: 20px;
+    margin-left: 8px;
+}
+
+.right {
+    display: flex;
+    justify-content: center;
+}
+
+.right ul {
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+}
+
+.right ul li {
+    position: relative;
+    z-index: 10;
+}
+
+.right ul li a {
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    display: inline-block;
+    text-decoration: none;
+    color: inherit;
+    position: relative;
+    transition: transform 0.3s ease;
+    padding: 4px 0;
+    line-height: 1;
+    z-index: 2;
+}
+
+.right ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: rgb(62, 222, 124);
+    left: 0;
+    bottom: 0;
+    transition: width 0.3s ease;
+}
+
+.right ul li a:hover {
+    transform: scale(1.1);
+    color: rgb(62, 222, 124);
+}
+
+.right ul li a:hover::after {
+    width: 100%;
+}
+
+.contact-btn {
+    padding: 8px 16px;
+    border: 2px solid white;
+    border-radius: 6px;
+    background-color: transparent;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-block;
+    z-index: 10;
+}
+
+.contact-btn:hover {
+    background-color: rgb(62, 222, 124);
+    color: rgb(240, 250, 244);
+    cursor: pointer;
+    border: 2px solid rgb(62, 222, 124);
+    transform: scale(1.1);
+}
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    cursor: pointer;
+    z-index: 1000;
+    width: 30px;
+    height: 20px;
+    position: relative;
+    margin-left: 15px;
+}
+
+.hamburger span {
+    display: block;
+    position: absolute;
+    height: 3px;
+    width: 100%;
+    background: white;
+    border-radius: 3px;
+    opacity: 1;
+    left: 0;
+    transform: rotate(0deg);
+    transition: .25s ease-in-out;
+}
+
+.hamburger span:nth-child(1) {
+    top: 0px;
+}
+
+.hamburger span:nth-child(2) {
+    top: 8px;
+}
+
+.hamburger span:nth-child(3) {
+    top: 16px;
+}
+
+.hamburger.open span:nth-child(1) {
+    top: 8px;
+    transform: rotate(135deg);
+    background: rgb(62, 222, 124);
+}
+
+.hamburger.open span:nth-child(2) {
+    opacity: 0;
+    left: -60px;
+}
+
+.hamburger.open span:nth-child(3) {
+    top: 8px;
+    transform: rotate(-135deg);
+    background: rgb(62, 222, 124);
+}
+
+/* Landing Page Section CSS */
+.landing-page {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 90vh;
+    padding: 40px 0;
+    position: relative;
+}
+
+.left-section {
+    width: 37%;
+    font-size: 2.6rem;
+    color: rgb(62, 222, 124);
+    animation: fadeInLeft 1s ease forwards;
+    z-index: 5;
+}
+
+.right-section {
+    width: 43%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    animation: fadeInRight 1s ease forwards 0.3s;
+    opacity: 0;
+    z-index: 1;
+}
+
+.right-section img {
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.6s ease;
+    filter: grayscale(70%);
+}
+
+.right-section:hover img {
+    transform: scale(1.05);
+    filter: grayscale(30%);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Responsive CSS */
+.nav-toggle {
+    display: none;
+}
+
+/* Large desktop screens */
+@media screen and (min-width: 1441px) {
+    .landing-page {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+    
+    .left-section {
+        font-size: 3rem;
+    }
+    
+    .right-section img {
+        max-width: 90%;
+    }
+}
+
+/* Standard desktop screens */
+@media screen and (max-width: 1440px) and (min-width: 1025px) {
+    .landing-page {
+        padding: 20px 40px;
+    }
+}
+
+/* Small desktop and tablet landscape */
+@media screen and (max-width: 1024px) {
+    nav {
+        padding: 15px 30px;
+    }
+    
+    .right ul {
+        gap: 2rem;
+    }
+    
+    .left-section {
+        width: 45%;
+        font-size: 2.2rem;
+    }
+
+    .right-section {
+        width: 45%;
+    }
+    
+    .landing-page {
+        padding: 20px;
+    }
+}
+
+/* Tablet portrait */
+@media screen and (max-width: 900px) {
+    .right ul {
+        gap: 1.5rem;
+    }
+    
+    .left-section {
+        font-size: 2rem;
+    }
+}
+
+/* Mobile landscape and small tablet */
+@media screen and (max-width: 768px) {
+    nav {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 15px 20px;
+    }
+    
+    .hamburger {
+        display: block; /* Make sure hamburger is visible */
+    }
+    
+    .contact-btn {
+        display: none; /* Hide contact button on mobile */
+    }
+    
+    .right {
+        display: none;
+        width: 100%;
+        order: 3;
+    }
+    
+    .right.active {
+        display: block;
+        animation: fadeInDown 0.3s ease forwards;
+        background-color: rgba(0, 0, 5, 0.95);
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        padding: 20px 0;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+    
+    .right ul {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+        align-items: center;
+    }
+    
+    .landing-page {
+        flex-direction: column;
+        min-height: 100vh;
+        padding: 0;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .left-section {
+        width: 90%;
+        text-align: center;
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+        padding: 0 15px;
+    }
+    
+    .right-section {
+         width: 85%;
+        margin-top: 10px; /* Reduced from 20px */
+        flex: 0 0 auto; /* Don't allow this to grow too much */
+        max-height: 50vh; /* Limit maximum height */
+    }
+
+
+.right-section img {
+        max-height: 45vh; /* Limit image height */
+        object-fit: contain;
+    }
+    
+    /* Fix spacing around typed element */
+    #element {
+        min-height: 2em; /* Provide consistent height for the typing area */
+        display: block;
+    }
+
+
+}
+
+/* Mobile devices */
+@media screen and (max-width: 576px) {
+    nav {
+        padding: 10px 15px;
+    }
+    
+    .logo {
+        font-size: 30px;
+    }
+    
+    .left-section {
+        width: 100%;
+        font-size: 1.6rem;
+    }
+    
+    .right-section {
+        width: 100%;
+    }
+    
+    .contact-btn {
+        font-size: 0.9rem;
+        padding: 6px 12px;
+    }
+    
+    /* Ensure hamburger is visible */
+    .hamburger {
+        display: block;
+        position: relative;
+        z-index: 1000;
+    }
+}
+
+/* Small mobile devices */
+@media screen and (max-width: 375px) {
+    .logo {
+        font-size: 24px;
+    }
+    
+    .left-section {
+        font-size: 1.4rem;
+    }
+    
+    .right-section img {
+        max-width: 100%;
+    }
+    
+    .hamburger {
+        display: block; /* Explicitly ensure visible */
+        margin-right: 5px;
+    }
+    
+    .contact-btn {
+        font-size: 0.8rem;
+        padding: 5px 10px;
+    }
+}
+
+/* Extremely small devices */
+@media screen and (max-width: 320px) {
+    .logo {
+        font-size: 22px;
+    }
+    
+    .left-section {
+        font-size: 1.2rem;
+    }
+    
+    /* Make sure the hamburger menu is visible and positioned correctly */
+    .hamburger {
+        display: block;
+        margin-right: 0;
+    }
+    
+    nav {
+        justify-content: space-between;
+        padding: 10px;
+    }
+}
